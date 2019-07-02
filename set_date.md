@@ -14,6 +14,7 @@ Due to some limitation of STM32F103C's RTC this function is not supported in fir
 
 ```python
 import external_counter.external_counter as counter_api
+import datetime
 
 device_handle = counter_api.ExternalCounter("/dev/ttyACM1")
 device_handle.set_date(datetime.datetime.now())
