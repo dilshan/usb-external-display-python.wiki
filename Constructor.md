@@ -12,6 +12,6 @@ __init__(port)
 ```python
 import external_counter.external_counter as counter_api
 
-device_handle = counter_api.ExternalCounter('/dev/ttyACM0')
+device_handle = counter_api.ExternalCounter('/dev/ttyACM1')
 device_handle.close_device()
 ```
