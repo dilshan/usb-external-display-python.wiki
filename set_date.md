@@ -8,6 +8,8 @@ set_date(date_info)
 
 * **date_info**: Date object to update the system date of the display unit.
 
+Due to some limitation of STM32F103C's RTC this function is not supported in firmware version 1.0. For more information check [low-level API documentation](https://github.com/dilshan/usb-external-display/wiki/API-mode#set-system-date).
+
 ### Example
 
 ```python
