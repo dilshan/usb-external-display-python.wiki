@@ -4,7 +4,7 @@ Forcefully switch display panel to idle mode.
 to_idle()
 ```
 
-### Parameters
+### Example
 
 ```python
 import external_counter.external_counter as counter_api
