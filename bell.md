@@ -13,3 +13,8 @@ device_handle = counter_api.ExternalCounter("/dev/ttyACM1")
 device_handle.bell()
 device_handle.close_device()
 ```
+
+### See also
+
+* [Constructor](https://github.com/dilshan/usb-external-display-python/wiki/Constructor)
+* [show_message](https://github.com/dilshan/usb-external-display-python/wiki/show_message)
