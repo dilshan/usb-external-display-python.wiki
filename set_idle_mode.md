@@ -24,3 +24,10 @@ device_handle = counter_api.ExternalCounter("/dev/ttyACM1")
 device_handle.set_idle_mode(1)
 device_handle.close_device()
 ```
+
+### See also
+
+* [Constructor](https://github.com/dilshan/usb-external-display-python/wiki/Constructor)
+* [set_time](https://github.com/dilshan/usb-external-display-python/wiki/set_time)
+* [set_idle_message](https://github.com/dilshan/usb-external-display-python/wiki/set_idle_message)
+* [to_idle](https://github.com/dilshan/usb-external-display-python/wiki/to_idle)
