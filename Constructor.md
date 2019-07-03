@@ -15,3 +15,8 @@ import external_counter.external_counter as counter_api
 device_handle = counter_api.ExternalCounter("/dev/ttyACM1")
 device_handle.close_device()
 ```
+
+### See also
+
+* [open_device](https://github.com/dilshan/usb-external-display-python/wiki/open_device)
+* [close_device](https://github.com/dilshan/usb-external-display-python/wiki/close_device)
