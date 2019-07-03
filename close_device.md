@@ -11,7 +11,7 @@ import external_counter.external_counter as counter_api
 
 device_handle = counter_api.ExternalCounter("/dev/ttyACM1")
 device_handle.close_device()
-```python
+```
 
 ### See also
 
