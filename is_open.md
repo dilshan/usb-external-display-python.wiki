@@ -18,3 +18,8 @@ else:
    print("Display module is not available")
 device_handle.close_device()
 ```
+
+### See also
+
+* [Constructor](https://github.com/dilshan/usb-external-display-python/wiki/Constructor)
+* [close_device](https://github.com/dilshan/usb-external-display-python/wiki/close_device)
