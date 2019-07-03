@@ -17,3 +17,9 @@ device_handle = counter_api.ExternalCounter("/dev/ttyACM1")
 device_handle.set_idle_message("1969 07 20")
 device_handle.close_device()
 ```
+
+### See also
+
+* [Constructor](https://github.com/dilshan/usb-external-display-python/wiki/Constructor)
+* [set_idle_number](https://github.com/dilshan/usb-external-display-python/wiki/set_idle_number)
+* [set_idle_mode](https://github.com/dilshan/usb-external-display-python/wiki/set_idle_mode)
