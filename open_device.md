@@ -20,3 +20,9 @@ device_handle.open_device()
 device_handle.show_message("1.50659")
 device_handle.close_device()
 ```
+
+### See also
+
+* [Constructor](https://github.com/dilshan/usb-external-display-python/wiki/Constructor)
+* [close_device](https://github.com/dilshan/usb-external-display-python/wiki/close_device)
+* [is_open](https://github.com/dilshan/usb-external-display-python/wiki/is_open)
