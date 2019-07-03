@@ -29,5 +29,6 @@ device_handle.close_device()
 
 * [Constructor](https://github.com/dilshan/usb-external-display-python/wiki/Constructor)
 * [set_time](https://github.com/dilshan/usb-external-display-python/wiki/set_time)
+* [set_date](https://github.com/dilshan/usb-external-display-python/wiki/set_date)
 * [set_idle_message](https://github.com/dilshan/usb-external-display-python/wiki/set_idle_message)
 * [to_idle](https://github.com/dilshan/usb-external-display-python/wiki/to_idle)
